@@ -1,0 +1,4 @@
+id,nombre,precio,stock,estado
+1,Mouse,15000,10,activo
+2,Teclado,25000,5,activo
+3,Monitor,180000,8,activo
